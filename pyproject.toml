@@ -1,0 +1,27 @@
+[project]
+name = "pic-tagger"
+version = "0.1.0"
+description = "zero-shot image tagging with clip + resnet"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Minh Le", email = "ducminhldm@gmail.com" }]
+dependencies = [
+  "torch>=2.1",
+  "torchvision>=0.16",
+  "transformers>=4.40",
+  "Pillow>=10",
+  "gradio>=4.20",
+  "numpy>=1.26",
+  "typer>=0.9"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
