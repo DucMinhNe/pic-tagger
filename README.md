@@ -1,5 +1,20 @@
 # pic-tagger
 
-image tagger with clip + resnet.
+> Zero-shot image tagging and classification.
 
-WIP.
+## Features
+
+- CLIP zero-shot
+- ResNet fine-tuning
+- Gradio web demo
+- Batch CLI
+
+## Status
+
+Work in progress — see roadmap below.
+
+## Quick start
+
+```bash
+pip install -e .
+```
