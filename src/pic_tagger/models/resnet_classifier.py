@@ -16,3 +16,8 @@ class ResNetClassifier:
     def predict(self, *args, **kwargs):
         """Predict top-K labels."""
         raise NotImplementedError
+
+
+def _pick_device():
+    import torch
+    return 'cuda' if torch.cuda.is_available() else 'cpu'
