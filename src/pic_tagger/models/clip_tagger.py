@@ -19,3 +19,6 @@ class ClipTagger:
 
 
 _DEFAULT_LABELS = ['cat', 'dog', 'car', 'tree', 'sky', 'water', 'food', 'person']
+
+
+# always coerce to RGB before encode
