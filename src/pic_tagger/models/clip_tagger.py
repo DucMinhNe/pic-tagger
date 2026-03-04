@@ -16,3 +16,6 @@ class ClipTagger:
     def tag(self, *args, **kwargs):
         """Tag an image with a label set."""
         raise NotImplementedError
+
+
+_DEFAULT_LABELS = ['cat', 'dog', 'car', 'tree', 'sky', 'water', 'food', 'person']
