@@ -16,3 +16,7 @@ class Tagger:
     def tag_batch(self, *args, **kwargs):
         """Tag many images."""
         raise NotImplementedError
+
+
+def _topk(scores, k):
+    return sorted(scores.items(), key=lambda x: -x[1])[:k]
