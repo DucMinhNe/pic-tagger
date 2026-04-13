@@ -10,3 +10,6 @@ def build_interface():
 def main():
     """Launch the demo."""
     raise NotImplementedError
+
+
+_CSS = '.gradio-container { max-width: 900px }'
