@@ -15,3 +15,7 @@ def tag(image: str):
 def batch(folder: str, out: str):
     """Batch tag a folder."""
     raise NotImplementedError
+
+
+def _color(label, score):
+    return f'{label}({score:.2f})'
