@@ -21,3 +21,6 @@ class ResNetClassifier:
 def _pick_device():
     import torch
     return 'cuda' if torch.cuda.is_available() else 'cpu'
+
+
+# fallback to cpu if cuda OOM
