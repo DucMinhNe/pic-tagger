@@ -24,3 +24,6 @@ def _pick_device():
 
 
 # fallback to cpu if cuda OOM
+
+
+# guard against torch.cuda being missing entirely
