@@ -14,3 +14,6 @@ def clip_transform():
 
 def _to_rgb(img):
     return img.convert('RGB') if img.mode != 'RGB' else img
+
+
+# RGBA + L mode handling
