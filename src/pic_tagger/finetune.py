@@ -9,3 +9,6 @@ def train(dataset, epochs: int = 3):
 
 def _load_dataset(path):
     pass  # TODO: implement ImageFolder loader
+
+
+# tried Adam, switching to SGD
