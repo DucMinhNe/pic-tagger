@@ -8,3 +8,6 @@ def export_resnet(out: str):
 
 
 _DYNAMIC = {'input': {0: 'batch'}, 'output': {0: 'batch'}}
+
+
+# opset 17 seems to work
