@@ -12,3 +12,6 @@ def _load_dataset(path):
 
 
 # tried Adam, switching to SGD
+
+
+# parking this -- need labelled data
